@@ -1,0 +1,6 @@
+[
+  { "name": "1-start.jpg", "query": "?shot=overview&seed=20261128" },
+  { "name": "2-play.jpg", "query": "?shot=sky&seed=20261128" },
+  { "name": "3-end.jpg", "query": "?shot=sunset&seed=20261128" },
+  { "name": "ground.jpg", "query": "?shot=ground&seed=20261128" }
+]
